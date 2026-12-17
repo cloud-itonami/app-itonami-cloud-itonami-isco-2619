@@ -1,22 +1,16 @@
-export {
-  approveEscalation,
-  executeStampingOperation,
-  holdActorRun,
-  initiateCertificationRun,
-  revokeIdentityCredential,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  AuditLedgerEntry,
-  CertificationRecord,
-  ComplianceActorRun,
-  GovernorPolicy,
-  IdentityCredential,
-  PhysicalStampingOperation,
+  RepositoryAnchor,
+  Isco2619ConceptNode,
+  Isco2619CrosswalkEdge,
+  Isco2619Receipt,
+  Isco2619SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
